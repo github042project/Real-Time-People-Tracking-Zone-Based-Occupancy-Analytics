@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:1D4ED8,75:06B6D4,100:22C55E&height=240&section=header&text=People%20Tracking%20%26%20Occupancy%20Analytics&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Real-time%20detection%20%E2%80%A2%20Multi-object%20tracking%20%E2%80%A2%20Zone-based%20insights&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=06B6D4&center=true&vCenter=true&width=680&lines=%F0%9F%91%81%EF%B8%8F+Detect+every+person+with+YOLOv8;%F0%9F%86%94+Track+them+with+persistent+IDs+(DeepSORT);%F0%9F%97%BA%EF%B8%8F+Count+occupancy+zone+by+zone;%F0%9F%93%88+Find+peak+times+%26+unique+visitors;%F0%9F%93%84+Export+everything+to+CSV" alt="typing animation"/>
+<img src="assets/banner.svg" width="100%" alt="People Tracking and Occupancy Analytics banner"/>
 
 <br/>
 
@@ -238,4 +236,4 @@ python main.py
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,25:06B6D4,60:1D4ED8,100:0F172A&height=120&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt=""/>

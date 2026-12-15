@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.45" stop-color="#1D4ED8"/>
+      <stop offset="0.8" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <style>
+      .title { font: 700 42px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff; }
+      .sub { font: 500 20px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E0F2FE; letter-spacing: 1px; }
+      .tag { font: 600 22px Consolas, 'Courier New', monospace; fill: #FDE047; opacity: 0;
+             animation: cycle 15s infinite; }
+      .t2 { animation-delay: 3s; } .t3 { animation-delay: 6s; } .t4 { animation-delay: 9s; } .t5 { animation-delay: 12s; }
+      @keyframes cycle { 0% {opacity:0} 3% {opacity:1} 17% {opacity:1} 20% {opacity:0} 100% {opacity:0} }
+      .box { fill: none; stroke: #4ADE80; stroke-width: 3; }
+      .id { font: 700 14px Consolas, monospace; fill: #4ADE80; }
+      .walk { animation: walk 9s ease-in-out infinite alternate; }
+      .walk2 { animation: walk2 11s ease-in-out infinite alternate; }
+      @keyframes walk { from { transform: translateX(0) } to { transform: translateX(70px) } }
+      @keyframes walk2 { from { transform: translateX(0) } to { transform: translateX(-80px) } }
+      .scan { animation: scan 4s linear infinite; }
+      @keyframes scan { from { transform: translateY(0) } to { transform: translateY(260px) } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+
+  <!-- scanning line -->
+  <rect class="scan" x="0" y="0" width="1200" height="2" fill="#67E8F9" opacity="0.5"/>
+
+  <!-- tracked people, left -->
+  <g class="walk">
+    <rect class="box" x="70" y="110" width="46" height="110" rx="3"/>
+    <text class="id" x="70" y="102">ID: 7</text>
+    <circle cx="93" cy="220" r="5" fill="#EF4444"/>
+  </g>
+  <g class="walk2">
+    <rect class="box" x="1060" y="90" width="50" height="120" rx="3"/>
+    <text class="id" x="1060" y="82">ID: 12</text>
+    <circle cx="1085" cy="210" r="5" fill="#EF4444"/>
+  </g>
+  <g class="walk" style="animation-duration:13s">
+    <rect class="box" x="980" y="200" width="40" height="90" rx="3"/>
+    <text class="id" x="980" y="193">ID: 3</text>
+    <circle cx="1000" cy="290" r="5" fill="#EF4444"/>
+  </g>
+
+  <!-- text -->
+  <text class="title" x="600" y="118" text-anchor="middle">👁️ People Tracking &amp; Occupancy Analytics</text>
+  <text class="sub" x="600" y="160" text-anchor="middle">REAL-TIME DETECTION  •  MULTI-OBJECT TRACKING  •  ZONE-BASED INSIGHTS</text>
+
+  <text class="tag t1" x="600" y="225" text-anchor="middle">&gt; Detecting every person with YOLOv8_</text>
+  <text class="tag t2" x="600" y="225" text-anchor="middle">&gt; Tracking them with persistent IDs (DeepSORT)_</text>
+  <text class="tag t3" x="600" y="225" text-anchor="middle">&gt; Counting occupancy zone by zone_</text>
+  <text class="tag t4" x="600" y="225" text-anchor="middle">&gt; Finding peak times &amp; unique visitors_</text>
+  <text class="tag t5" x="600" y="225" text-anchor="middle">&gt; Exporting everything to CSV_</text>
+
+  <!-- bottom wave -->
+  <path d="M0 290 C 200 250, 400 320, 600 290 S 1000 260, 1200 295 V320 H0 Z" fill="#0D1117" opacity="0.9"/>
+</svg>
